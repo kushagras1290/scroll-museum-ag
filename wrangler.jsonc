@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "scroll-museum",
+  "pages_build_output_dir": ".open-next",
+  "compatibility_date": "2025-01-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  /**
+   * D1 database binding.
+   * 
+   * After creating the database via:
+   *   npx wrangler d1 create scroll-museum-db
+   * 
+   * Copy the `database_id` from the output and paste it below.
+   */
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "scroll-museum-db",
+      "database_id": "72a65977-fc0d-4544-9f44-2c15bbb8eddd"
+    }
+  ]
+}
